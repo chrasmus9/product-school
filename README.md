@@ -2,7 +2,7 @@
 
 > My final project for Product School's **Product Leadership** certification. One scenario, **Fable Growth** (B2C) or **Meridian Foundations** (B2B), or my own instructor-approved initiative, taken from a board-ready product strategy to a complete business case across six in-class labs.
 
-This is a **template repo**. Click **Use this template → Create a new repository**, name it something like `product-leadership-final`, and fill in one folder per deliverable as you go. This is an **individual project**: your work is yours alone.
+This is an **individual project**: the work is my own. The final presentation is [`final-presentation.html`](final-presentation.html) in the root of this repo.
 
 ---
 
@@ -21,7 +21,7 @@ This is a **template repo**. Click **Use this template → Create a new reposito
 
 _What is your scenario, where will you play, and what is the single hard bet you're making?_
 
-___
+**Fable Growth (B2C):** Fable plays for paying users aged 25 to 45 with a big life change coming up, and bets that reaching out before stress hits will keep them paying after they feel better.
 
 ## How to submit
 
