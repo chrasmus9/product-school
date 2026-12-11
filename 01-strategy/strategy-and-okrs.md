@@ -14,13 +14,13 @@
 
 ## 2. Your one hard no
 
-> **Hard no:** We will not keep making more general content, like new meditations and sleep stories for everyone. We only make plans for specific life events. More of the same content does not give people a reason to come back.
+> **Hard no:** We will not keep making more general content for everyone, like new meditations and sleep stories. We will make new content, but only short plans for specific life events. More of the same general content does not give people a reason to come back.
 
 ## 3. OKR cascade
 
 > **Objective:** Make Fable the app people use to get ready for life's big moments.
 >
-> - **KR1:** 3 in 10 paying users add at least one upcoming life event in their first three months.
+> - **KR1:** 7 in 10 users who finish a plan say they felt ready for their event.
 > - **KR2:** 6 in 10 users who add an event finish their plan before the event.
 > - **KR3:** The share of paying users still paying after six months goes from about 30% to 45%.
 
